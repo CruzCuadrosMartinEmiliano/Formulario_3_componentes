@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside>
+    <div>
+        <form name="formulario" method="get" id="formulario" onsubmit="return validar(this)">
+                <label for="nombre">
+                Nombre:
+                </label>
+                <br>
+                <input type="text" name="nombre" id="nombre" placeholder="Full name">
+                <br>
+                <label for="edad">
+                Edad:
+                </label>
+                <br>
+                <input type="number" name="edad" id="edad" placeholder="Age">
+                <br>
+                <label for="email">
+                Email:
+                </label>
+                <br>
+                <input type="email" name="email" id="email" placeholder="Email">
+                <br>
+                <input type="submit" name="Enviar" value="Enviar registro">
+                <input type="reset" name="borrar" value="borrar datos">
+        </form>
+    </div>
+    </aside>
+    
+<script src="validar_formulario.js">
+</script>
+</body>
+</html>

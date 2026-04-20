@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding:0 ;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+
+}
+body{
+background-color:#F4F1DE;
+    display: flex;
+    flex-direction: column;
+}
+div{
+    align-items: center;
+    padding: 40px;
+    text-align: justify;
+    background-color:#3D405B ;
+    border-radius:50px ;
+    display: flex ;
+    width: 180px; 
+    gap:20px ;
+    
+    
+}
+aside{
+    padding:40px ;
+    
+}
+label{
+    color: #F2F4F7;
+    
+}
+input{
+    background-color: #81B29A;
+    color: #F2F4F7;
+    border-radius:5px ;
+}
